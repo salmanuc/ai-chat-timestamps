@@ -43,3 +43,10 @@ Some sites' terms may restrict userscripts. Use at your own risk.
 - The combined script has been checked on mock pages, not verified on every live site.
 - Claude matching is by text, so very similar messages may get the wrong time, and new messages may need a reload.
 - Grok has no `promptOutsideBox` effect.
+
+## Disclaimer
+
+The code for the individual sites came from mixed sources. Some of it was taken from GitHub repositories (the exact ones are not remembered). Some was made using console code given by ChatGPT, with scripts written by Claude. These were then modified and combined into this script.
+
+No claim is made that all of the code is original. If you recognise your work here, please open an issue so it can be credited or removed. The MIT license in this repository cannot grant rights over any third-party code that its author did not license that way.
+
