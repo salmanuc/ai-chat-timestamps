@@ -44,9 +44,28 @@ Some sites' terms may restrict userscripts. Use at your own risk.
 - Claude matching is by text, so very similar messages may get the wrong time, and new messages may need a reload.
 - Grok has no `promptOutsideBox` effect.
 
-## Disclaimer
+## Disclaimer and Attribution
 
-The code for the individual sites came from mixed sources. Some of it was taken from GitHub repositories (the exact ones are not remembered). Some was made using console code given by ChatGPT, with scripts written by Claude. These were then modified and combined into this script.
+This project combines code from multiple sources, with modifications and additional integrations.
 
-No claim is made that all of the code is original. If you recognise your work here, please open an issue so it can be credited or removed. The MIT license in this repository cannot grant rights over any third-party code that its author did not license that way.
+### Third-party sources
 
+The following projects and scripts were used as references or sources for portions of the code:
+
+- [Hangzhi/chatgpt-timestamp-extension](https://github.com/Hangzhi/chatgpt-timestamp-extension) — ChatGPT timestamp implementation. Copyright © 2025 Hangzhi. MIT License.
+- [KUDsCo/timestamp-injector-for-gemini](https://github.com/KUDsCo/timestamp-injector-for-gemini) — Gemini timestamp implementation. Copyright © 2026 kuds. MIT License.
+- [ScriptCat Script 8288](https://scriptcat.org/en/script-show-page/8288) — DeepSeek timestamp implementation. Published under MIT License.
+
+### AI-assisted development
+
+The remaining site integrations and functionality were developed with assistance from ChatGPT and Claude. This included code generation, browser-console experimentation, debugging, modifications, and integration.
+
+### Licensing and ownership
+
+The original authors retain copyright over their respective contributions. This repository does not claim exclusive authorship of third-party code.
+
+The MIT license included in this repository applies to original contributions that can legitimately be licensed by this project. Third-party contributions remain subject to their respective licenses and copyright notices.
+
+If you recognize your work here and believe it has not been appropriately attributed, please open an issue so it can be reviewed, credited, or removed.
+
+This project is independently maintained and is not affiliated with or endorsed by the authors of the referenced projects or the supported AI platforms.
