@@ -12,7 +12,6 @@
 // @match        https://chat.mistral.ai/*
 // @match        https://chat.amboss.com/*
 // @match        https://next.amboss.com/us/chat/*
-// @icon         https://thumbs.dreamstime.com/b/smartwatch-chip-symbolizing-wearable-ai-technology-use-smartwatch-chip-symbolizing-wearable-ai-341124765.jpg
 // @updateURL    https://raw.githubusercontent.com/salmanuc/ai-chat-timestamps/main/ai-chat-timestamps.user.js
 // @downloadURL  https://raw.githubusercontent.com/salmanuc/ai-chat-timestamps/main/ai-chat-timestamps.user.js
 // @run-at       document-start
